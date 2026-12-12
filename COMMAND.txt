@@ -1,0 +1,12 @@
+=== IMPORTANT COMMANDS FOR JHG LTD WEBSITE (SAVE FOR REPEATED USE) ===
+
+1. Start website & broadcast locally on my computer and phone Wi-Fi:
+npm run dev -- --host
+
+2. Check for errors / build the website:
+npm run build
+
+3. Save & send my latest code to GitHub (auto-updates Vercel):
+git add .
+git commit -m "Update JHG Ltd website"
+git push
